@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="C:\Users\Dell3\OneDrive\Desktop\hony\banner.jpeg"
+  <img src=
        alt="CropIQ - Deep Learning Based Multi-Crop Disease Detection & Precision Spraying"
        width="100%">
 </p>
